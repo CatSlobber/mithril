@@ -72,7 +72,6 @@ modules:
       - 517 # Caffeine
       - 10070 # ChromaLeon
       - 3210 # Compiz window effect
-      - 2087 # Desktop Icons NG (DING)
       - 3843 # Just Perfection
       - 10448 # Simple Taskbar
 
