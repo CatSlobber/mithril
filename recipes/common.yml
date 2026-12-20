@@ -91,7 +91,6 @@ modules:
           - org.mozilla.firefox
           - com.github.tchx84.Flatseal
           - com.toolstack.Folio
-          - org.gnome.font-viewer
           - org.fooyin.fooyin
           - org.gnome.Logs
           - org.gnome.Loupe
@@ -108,3 +107,7 @@ modules:
   - type: gschema-overrides
     include:
       - zz1-common.gschema.override
+
+  - type: script
+    scripts:
+      - font-stem-darkening.sh
