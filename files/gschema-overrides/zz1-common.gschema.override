@@ -26,7 +26,7 @@ cursor-theme='Bibata-Original-Classic'
 font-name='Adwaita Sans 11'
 document-font-name='Lato 12'
 monospace-font-name='JetBrains Mono 11'
-font-hinting='none'
+font-hinting='slight'
 font-antialiasing='grayscale'
 
 [org.gtk.settings.file-chooser]
