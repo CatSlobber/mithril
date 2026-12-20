@@ -11,7 +11,6 @@
 - Bibata Original Classic cursors
 
 ### Installed & Preconfigured Gnome Extensions
-- Advanced Media Controller
 - ArcMenu
 - Auto Move Windows
 - Blur my Shell
