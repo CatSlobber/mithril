@@ -58,14 +58,14 @@ modules:
   - type: fonts
     fonts:
       google-fonts:
+        - Geist
+        - Geist Mono
         - JetBrains Mono
         - Lato
         - Libre Baskerville
-        - Public Sans
 
   - type: gnome-extensions
     install:
-      - 9184 # Advanced Media Controller
       - 3628 # ArcMenu
       - 16 # Auto Move Windows
       - 3193 # Blur my Shell
