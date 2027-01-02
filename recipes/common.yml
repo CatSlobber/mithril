@@ -58,11 +58,21 @@ modules:
   - type: fonts
     fonts:
       google-fonts:
+        - Barlow
+        - EB Garamond
+        - Figtree
+        - Fraunces
         - Geist
         - Geist Mono
+        - IBM Plex Sans
         - JetBrains Mono
         - Lato
         - Libre Baskerville
+        - Nunito
+        - Playfair
+        - Poppins
+        - Quicksand
+        - Space Grotesk
 
   - type: gnome-extensions
     install:
